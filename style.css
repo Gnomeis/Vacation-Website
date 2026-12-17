@@ -1,0 +1,294 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Fredoka", sans-serif;
+}
+
+header {
+    background: #eaeaea;
+    padding: 1rem 10px;
+}
+
+header span {
+    color: #1f7ba3;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+img.hero {
+    width: 100%;
+    height: auto;
+    padding: 0;
+}
+
+@media only screen and (max-width: 800px) {
+
+    nav {
+        background-color: #E9D617;
+    }
+
+    nav ul {
+        margin: 0;
+        list-style-type: none;
+        padding: 0;
+    }
+
+    nav a {
+        padding: .83rem;
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        color: #1f7ba3;
+        font-size: 1.1rem;
+        font-weight: 700;
+        border-bottom: solid 1px #1f1f1f;
+    }
+
+    nav li a:hover {
+        background-image: linear-gradient(0deg, #a0e182, #1f7ba3);
+        color: #eaeaea;
+    }
+
+    nav li.active a {
+        background-image: linear-gradient(0deg, #a0e182, #1f7ba3);
+        color: #eaeaea;
+    }
+}
+
+@media only screen and (min-width: 801px) {
+
+    nav {
+        background-color: #E9D617;
+    }
+
+    nav ul {
+        margin: 0;
+        list-style-type: none;
+        padding: 0 10px;
+
+        display: flex;
+    }
+
+    nav a {
+        padding: .83rem 1rem;
+        display: block;
+        text-decoration: none;
+        color: #1f7ba3;
+        font-size: 1.1rem;
+        font-weight: 700;
+    }
+
+    nav li a:hover {
+        background-image: linear-gradient(0deg, #a0e182, #1f7ba3);
+        color: #eaeaea;
+    }
+
+    nav li.active a {
+        background-image: linear-gradient(0deg, #a0e182, #1f7ba3);
+        color: #eaeaea;
+    }
+}
+
+figure.homepageimg {
+    float: right;
+    width: 40%;
+}
+
+figure.homepageimg img {
+    width: 100%;
+    height: auto;
+}
+
+figure.homepageimg figcaption {
+    text-align: center;
+    font-size: 1rem;
+}
+
+main {
+    padding: 1rem 10px;
+}
+
+main h1 {
+    color: #1f1f1f;
+}
+
+main h2 {
+    color: #1f7ba3;
+}
+
+main p {
+    margin: 0;
+    color: #222;
+}
+
+main ol {
+    padding: .5rem 30px;
+    background-color: #eaeaea;
+}
+
+main dl dt {
+    color: #1f1f1f;
+    font-weight: 700;
+    margin-top: 1rem;
+}
+
+main dl dd {
+    color: #1f7ba3;
+    font-size: .9rem;
+    margin-left: 20px;
+}
+
+main ul {
+    list-style-type: circle;
+}
+
+main ul li {
+    line-height: 125%;
+    margin-bottom: .5rem;
+    font-size: .9rem;
+}
+
+main strong {
+    font-weight: 700;
+    color: black;
+}
+
+main em {
+    font-weight: 300;
+}
+
+main address {
+    font-style: normal;
+    background-color: #E9D617;
+    padding: .5rem;
+    border-radius: 10px;
+    border: 3px double #85a1de;
+    margin: 3px;
+    clear: both;
+}
+
+main a {
+    color: #1f7ba3;
+}
+
+main a:hover {
+    color: #1f1f1f;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background-color: #A0e182;
+    color: black;
+    padding: .6rem 2%;
+    text-align: left;
+}
+
+table td {
+    padding: .4rem 2%;
+}
+
+table tr {
+    background-color: #efefef;
+}
+
+table tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+table tr:hover {
+    background-color: #dfdfdf;
+}
+
+fieldset {
+    border-color: #a0e182;
+    color: #1f7ba3;
+    border-radius: 5px;
+}
+
+.blockForFeedback {
+    display: block;
+    margin-bottom: 1%;
+}
+
+.feedbackForm input {
+    border-radius: 5px;
+    border-style: solid;
+}
+
+fieldset legend {
+    color: #a0e182;
+}
+
+.feedbackForm textarea {
+    height: 6rem;
+    width: 99.5%;
+    border-radius: 5px;
+    border-width: 2px;
+}
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 10px;
+}
+
+div.gallery figure {
+    margin: 0;
+}
+
+div.gallery figure figcaption {
+    text-align: center;
+    font-size: 1rem;
+}
+
+div.gallery figure img:hover {
+    box-shadow: 10px 10px 10px 0px rgba(0, 0, 0, 40%);
+}
+
+footer {
+    background-color: #eaeaea;
+    background-image: linear-gradient(15deg, #176017, #e9d617);
+    text-align: center;
+    padding: 1rem 0;
+    clear: both;
+}
+
+footer p {
+    margin: 0;
+    font-size: .8rem;
+    color: #a0e182;
+    letter-spacing: 3px;
+}
+
+header,
+nav,
+main,
+footer {
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+body {
+    background-image: url('backgroundphoto.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+main {background-color: #ffffff}
+
+footer {
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+header {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
